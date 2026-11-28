@@ -123,10 +123,12 @@ goal: Build practical software and data solutions that make real teams faster.
 <br><br>
 
 <a href="https://github.com/henriquegnat">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=henriquegnat&bg_color=0B1120&color=38BDF8&line=2563EB&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" />
+  <img width="100%" src="./assets/activity-graph.svg" alt="Activity Graph" />
 </a>
 
 </div>
+
+<br>
 
 <!-- FOOTER WAVE -->
 <img width="100%" src="./assets/footer.svg" alt="Footer" />
