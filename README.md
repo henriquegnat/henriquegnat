@@ -80,6 +80,19 @@ goal: Build practical software and data solutions that make real teams faster.
       </p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h4><a href="https://github.com/henriquegnat/constitutional-study-app">Constitutional Study App — Estudo Ativo</a> <sub><code>NEW</code></sub> <sub><a href="https://henriquegnat.github.io/constitutional-study-app/"><code>LIVE DEMO</code></a></sub></h4>
+      <p>Plataforma web modular (<b>JS vanilla com ES Modules</b>, zero dependências) para estudo ativo de Direito Constitucional no celular e desktop: estudo em 3 camadas, flashcards com repetição espaçada (Leitner), simulados cronometrados com caderno de erros, discursivas e treino oral por voz. Desenvolvida em fluxo <b>AI-assisted engineering</b> com protocolo rigoroso de rastreabilidade de fontes oficiais (CF/88 e STF).</p>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript%20(ES%20Modules)-1E293B?style=flat-square&logo=javascript&logoColor=38BDF8" />
+        <img src="https://img.shields.io/badge/HTML5-1E293B?style=flat-square&logo=html5&logoColor=38BDF8" />
+        <img src="https://img.shields.io/badge/CSS3-1E293B?style=flat-square&logo=css3&logoColor=38BDF8" />
+        <img src="https://img.shields.io/badge/Web%20Speech%20API-1E293B?style=flat-square&logo=googlechrome&logoColor=38BDF8" />
+        <img src="https://img.shields.io/badge/GitHub%20Pages-1E293B?style=flat-square&logo=githubpages&logoColor=38BDF8" />
+      </p>
+    </td>
+  </tr>
 </table>
 
 ---
